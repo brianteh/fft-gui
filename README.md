@@ -34,8 +34,11 @@
    ```pip install -r requirements.txt```
 4. **Customize variables to suit your usecase**
    Configure baud rate and port: ```ser = serial.Serial("COM5",6000000, timeout=0.1)```
+   <br>
    Set visible range of frequency bin: ```BIN_START, BIN_END```
+   <br>
    Set how many values to be received(needs to match with your serial data): ```NUM_FLOATS```
+   <br>
    Set header and footer for frame: 
    ``` bash
    HEADER = b"\xaa\xbb"
