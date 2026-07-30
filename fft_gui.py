@@ -59,10 +59,10 @@ def read_fft_frame():
 
 
 # --- Plot GUI Setup ---
-app = pg.mkQApp("FFT Spectrum Analyzer")
+app = pg.mkQApp("FFT Spectrum GUI")
 
 main_win = QtWidgets.QWidget()
-main_win.setWindowTitle("Real-Time FFT Spectrum Analyzer")
+main_win.setWindowTitle("Real-Time FFT Spectrum GUI")
 main_win.resize(900, 600)
 main_layout = QtWidgets.QVBoxLayout(main_win)
 
