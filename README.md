@@ -30,9 +30,9 @@
    venv\Scripts\activate
    # On Linux/macOS:
    source venv/bin/activat
-3. **Install the dependencies**
+3. **Install the dependencies**<br>
    ```pip install -r requirements.txt```
-4. **Customize variables to suit your usecase**
+4. **Customize variables to suit your usecase**<br>
    Configure baud rate and port: ```ser = serial.Serial("COM5",6000000, timeout=0.1)```
    <br>
    Set visible range of frequency bin: ```BIN_START, BIN_END```
