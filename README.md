@@ -1,4 +1,4 @@
-# Real-Time FFT Spectrum Analyzer GUI
+# PART I: Real-Time FFT Spectrum Analyzer GUI
 
 ---
 
@@ -45,3 +45,10 @@
    FOOTER = b"\xcc\xdd"
 5. **To run**
    ```python fft_gui.py```
+
+
+# PART II: 1D CNN model that takes in the frequency bins and analyses it
+
+### arc_fault_model.ipynb 
+## NOTE: <br>
+We need to convert the model to .tflite (function included in the .ipynb) to be able to convert it on the ST EDGE AI platform: **<a>https://stm32ai-cs.st.com/</a>** 
