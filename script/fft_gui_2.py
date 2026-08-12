@@ -20,7 +20,7 @@ HEADER = b"\xaa\xbb"
 FOOTER = b"\xcc\xdd"
 
 # Slice settings (inclusive)
-BIN_START = 125
+BIN_START = 0
 BIN_END = 255
 
 rx_buffer = bytearray()
