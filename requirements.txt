@@ -2,3 +2,6 @@ numpy
 pyqtgraph
 PyQt5
 pyserial
+numpy
+pandas
+tensorflow

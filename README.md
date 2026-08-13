@@ -44,7 +44,7 @@
    HEADER = b"\xaa\xbb"
    FOOTER = b"\xcc\xdd"
 5. **To run**
-   ```python fft_gui.py```
+   ```cd script && python fft_gui.py```
 
 
 # PART II: 1D CNN model that takes in the frequency bins and analyses it
